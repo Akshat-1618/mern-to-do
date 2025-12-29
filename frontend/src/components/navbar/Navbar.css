@@ -1,0 +1,62 @@
+/* ============================
+   🌟 NAVBAR STYLING
+   ============================ */
+.custom-navbar {
+  background-color: #ffffff;
+  padding: 12px 0;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+/* Brand */
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.brand-text span {
+  color: #0d6efd;
+}
+
+/* Links */
+.nav-link-custom {
+  font-weight: 500;
+  color: #333 !important;
+  transition: color 0.2s ease;
+}
+
+.nav-link-custom:hover {
+  color: #0d6efd !important;
+}
+
+/* Mobile tweaks */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* ============================
+   📱 MOBILE NAVBAR FIX
+   ============================ */
+@media (max-width: 991px) {
+  .nav-mobile {
+    gap: 12px;
+    padding-top: 10px;
+  }
+
+  .nav-mobile .nav-item {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-mobile .btn {
+    width: 100%;
+  }
+
+  .nav-link-custom {
+    padding: 8px 0;
+  }
+}

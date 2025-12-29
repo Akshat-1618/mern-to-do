@@ -1,0 +1,23 @@
+.footer {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 15px 0;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px -4px 12px;
+  margin-top: auto;
+}
+
+.footer p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.footer span {
+  color: red;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .footer p {
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,43 @@
+/* ============================
+   📝 SIGNUP PAGE
+   ============================ */
+.signup-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.signup-card {
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Heading */
+.signup-card h2 {
+  font-weight: 700;
+}
+
+/* Inputs */
+.signup-card .form-control {
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+/* Button */
+.signup-card button {
+  padding: 10px;
+  font-weight: 500;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .signup-card {
+    padding: 25px;
+  }
+}
