@@ -18,3 +18,11 @@ yarn-debug.log*
 
 # OS
 .DS_Store
+
+# frontend
+frontend/node_modules
+frontend/.env
+
+# backend
+backend/node_modules
+backend/.env
