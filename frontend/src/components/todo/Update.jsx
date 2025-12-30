@@ -26,7 +26,7 @@ const Update = ({ update, close, refresh }) => {
     if (!update) return;
     try {
       await axios.put(
-        `http://localhost:1000/api/v2/updateTask/${update._id}`,
+        `${process.env.REACT_APP_API_URL}/api/v2/updateTask/${update._id}`,
         inputs
       );
       toast.success("Your task is updated");

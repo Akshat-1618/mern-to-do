@@ -36,8 +36,7 @@ router.post("/register", async (req, res) => {
     res.status(201).json({ message: "Sign Up Successful" });
 
   } catch (error) {
-    console.error("SIGNUP ERROR 👉", error);
-    res.status(500).json({ message: "Internal server error" });
+    return res.status(500).json({ message: "Signup failed" });
   }
 });
 
@@ -74,8 +73,7 @@ router.post("/signin", async (req, res) => {
     res.status(200).json({ others });
 
   } catch (error) {
-    console.error("SIGNIN ERROR 👉", error);
-    res.status(500).json({ message: "Server error during sign in" });
+    return res.status(500).json({ message: "Signin failed" });
   }
 });
 
